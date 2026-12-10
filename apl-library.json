@@ -3,7 +3,7 @@
  "package": "kml2geojson",
  "version": "1.0.0",
  "title": "مكتبة kml2geojson للغة APL",
- "description": "مكتبة kml2geojson للغة APL. كلمات عربية للغة APL تلف حزمة kml2geojson.",
+ "description": "تحويل ملفات KML إلى GeoJSON بأسماء عربية: الحفظ في ملف والتراكبات الأرضية.",
  "entry": "kml2geojson_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
